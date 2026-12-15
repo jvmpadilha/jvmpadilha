@@ -1,33 +1,57 @@
-<h1 align="center">Oi👋, eu sou o João Vitor</h1>
-<h3 align="center">Estudante de Sistemas de Informação</h3>
 
-- 🌱 Tenho estudado bastante **Java, Html, CSS e Javascript**
+# Hi, I'm João Vitor! 👋
 
-- 📫 Contato **joaovitormpadilha@gmail.com**
+**Information Systems Student | Software Development & Data Analytics**
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/https://www.linkedin.com/in/joao-vitor-padilha-26a070250/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/joao-vitor-padilha-26a070250/" height="30" width="40" /></a>
-</p>
+📍 Braga, Portugal
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> </p>
+## About Me
 
+I'm an Information Systems undergraduate at IBMR, a student at
+42 Porto, and currently completing a Data Analytics program
+at TripleTen.
 
+I'm passionate about technology, problem-solving, and artificial
+intelligence. My goal is to gain professional experience,
+continuously improve my technical skills, and contribute to
+meaningful projects.
 
+## Education
 
+- **IBMR** — Information Systems
+- **42 Porto** — Common Core
+- **TripleTen** — Data Analytics
 
-<!--
-**jvmpadilha/jvmpadilha** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Technologies I've Worked With
 
-Here are some ideas to get you started:
+### Programming
+![Programming](https://skillicons.dev/icons?i=c,python,java)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Web Development
+![Web](https://skillicons.dev/icons?i=html,css)
+
+### Data Analytics
+![Pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square)
+![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square)
+![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=flat-square&logo=scipy&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square)
+
+### Tools & Environments
+![Tools](https://skillicons.dev/icons?i=git,github,linux)
+
+## Currently Learning
+
+- C programming and memory management
+- Algorithms and data structures
+- Data analytics and statistical analysis
+- Software development fundamentals
+
+## Connect With Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/joao-vitor-padilha-26a070250/)
+
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:joaovitormpadilha@gmail.com)

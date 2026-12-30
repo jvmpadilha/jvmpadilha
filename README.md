@@ -69,6 +69,14 @@ for 51,525 US used car listings.
 
 [![Live Demo](https://img.shields.io/badge/Live_Demo-Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)](https://car-sales-app-ojkz.onrender.com/)
 
+### [Video Game Sales Analysis](https://github.com/jvmpadilha/video-game-sales-analysis)
+
+Exploratory data analysis of 16,715 video game records to identify market trends, regional preferences, platform performance, and factors influencing global sales.
+
+Includes data cleaning, statistical hypothesis testing, and business recommendations.
+
+**Technologies:** Python, pandas, Matplotlib, SciPy, Jupyter Notebook
+
 ## Connect With Me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/joao-vitor-padilha-26a070250/)

@@ -50,6 +50,25 @@ meaningful projects.
 - Data analytics and statistical analysis
 - Software development fundamentals
 
+## 42 School Projects
+
+[![Libft](https://img.shields.io/badge/Libft-C_Library-00599C?style=for-the-badge&logo=c&logoColor=white)](https://github.com/jvmpadilha/libft)
+
+[![ft_printf](https://img.shields.io/badge/ft__printf-Formatted_Output-00599C?style=for-the-badge&logo=c&logoColor=white)](https://github.com/jvmpadilha/ft_printf)
+
+[![Get Next Line](https://img.shields.io/badge/Get_Next_Line-File_Reading-00599C?style=for-the-badge&logo=c&logoColor=white)](https://github.com/jvmpadilha/get_next_line)
+
+## Data Analytics Projects
+
+### [US Used Car Sales Dashboard](https://github.com/jvmpadilha/car-sales-app)
+
+Exploratory data analysis and interactive dashboard
+for 51,525 US used car listings.
+
+**Technologies:** Python, pandas, Plotly, Streamlit
+
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)](https://car-sales-app-ojkz.onrender.com/)
+
 ## Connect With Me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/joao-vitor-padilha-26a070250/)
